@@ -1,4 +1,10 @@
-# AIDLC is Waterfall
+---
+title: "AIDLC is Waterfall"
+date: 2026-06-22
+draft: false
+tags: ["ai-coding", "methodology", "agile"]
+summary: "Amazon's AI-Driven Development Life Cycle is stage-gate methodology from the 1970s with an LLM in the loop. I tried it. Here's why it fails."
+---
 
 A couple of months ago, Amazon employees visited my workplace to present the AI-Driven Development Life Cycle — AIDLC. The pitch: a structured methodology for working with AI coding agents at scale. They showed us a maturity model, walked us through the workflow, and then we spent a day and a half in a hackathon trying to apply it. Fifty engineers, mostly seniors, broken into teams.
 
