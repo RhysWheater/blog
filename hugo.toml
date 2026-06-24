@@ -18,6 +18,9 @@ theme = 'PaperMod'
   name = "github"
   url = "https://github.com/rhyswheater"
 
+[markup.goldmark.renderer]
+  unsafe = true
+
 [menu]
   [[menu.main]]
     name = "Posts"
